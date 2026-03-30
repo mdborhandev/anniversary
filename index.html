@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our 1st Anniversary | Borhan & Fahu</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+    
+    <!-- Music Control -->
+    <div class="music-control" id="musicControl">
+        <button id="musicBtn" class="music-btn">
+            <span class="music-icon">🎵</span>
+            <span class="music-text">Play Music</span>
+        </button>
+        <audio id="bgMusic" loop>
+            <source src="img/Ehsaas Faheem Abdullah 320 Kbps.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="couple-names">
+                <span class="name">Borhan</span>
+                <span class="ampersand">&</span>
+                <span class="name">Fahu</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">1 Year of Us</span>
+                <span class="heart-pulse">❤️</span>
+            </h1>
+            <p class="hero-subtitle">Every difference made us stronger. 1 year with you, Fahu 🤍✨</p>
+            <div class="date-badge">
+                <span class="date-label">March 30, 2025 — March 30, 2026</span>
+            </div>
+            <button class="cta-btn" id="exploreBtn">
+                <span>Play Our Story</span>
+                <span class="btn-arrow">↓</span>
+            </button>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline-section" id="timeline">
+        <div class="section-title">
+            <h2>Our Journey</h2>
+            <p>Every moment tells a story</p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">March 30, 2025</div>
+                    <div class="timeline-title">The Beginning 💫</div>
+                    <div class="timeline-desc">The day our hearts found each other. A new chapter began with hope, love, and endless possibilities.</div>
+                </div>
+            </div>
+            <div class="timeline-line"></div>
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">March 30, 2026</div>
+                    <div class="timeline-title">1 Year Together 🎉</div>
+                    <div class="timeline-desc">365 days of laughter, growth, and unconditional love. Here's to forever, my love.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memory Gallery Section -->
+    <section class="memory-section" id="memories">
+        <div class="section-title">
+            <h2>Our Precious Memories</h2>
+            <p>Moments that made our year beautiful</p>
+        </div>
+        
+        <!-- Gallery Grid -->
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Images will be loaded dynamically -->
+            <div class="loading-placeholder">
+                <div class="loading-heart">❤️</div>
+                <p>Loading our memories...</p>
+            </div>
+        </div>
+
+        <!-- Slider Navigation -->
+        <div class="slider-controls" id="sliderControls" style="display: none;">
+            <button class="slider-btn prev-btn" id="prevBtn">❮</button>
+            <div class="slider-dots" id="sliderDots"></div>
+            <button class="slider-btn next-btn" id="nextBtn">❯</button>
+        </div>
+    </section>
+
+    <!-- Love Message Section -->
+    <section class="love-message-section" id="loveMessage">
+        <div class="love-message-container">
+            <div class="message-card">
+                <div class="card-header">
+                    <span class="card-heart">💌</span>
+                    <span class="card-title">A Message From My Heart</span>
+                </div>
+                <div class="message-content">
+                    <p class="typing-text" id="typingText"></p>
+                    <span class="cursor">|</span>
+                </div>
+                <div class="message-signature">
+                    <span>— Forever Yours, Borhan</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-hearts">
+                <span>❤️</span>
+                <span>🤍</span>
+                <span>💕</span>
+            </div>
+            <p class="footer-text">Made with love by Borhan for Fahu ❤️</p>
+            <p class="footer-date">Happy 1st Anniversary • March 30, 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
